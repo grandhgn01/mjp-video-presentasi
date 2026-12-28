@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MJP Distributor — Video Presentasi Bata Ringan</title>
+  <meta name="description" content="Putar dan unduh video presentasi vertikal Bata Ringan New Era Block dan Maccon Lite oleh MJP Distributor." />
+  <meta name="theme-color" content="#071126" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: linear-gradient(160deg, #060F24 0%, #0B1B3B 55%, #07191E 100%);
+      color: #F8FAFC;
+      min-height: 100vh;
+      padding: 28px 16px 56px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 16px 8px 10px;
+      border-radius: 16px;
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .brand-pill svg { width: 34px; height: 34px; }
+    .brand-name { font-size: 16px; font-weight: 900; letter-spacing: 0.1em; line-height: 1.1; text-align: left; }
+    .brand-sub { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; color: #FDE68A; text-transform: uppercase; }
+    h1 {
+      font-size: clamp(24px, 5vw, 34px);
+      font-weight: 900;
+      line-height: 1.2;
+      margin-top: 6px;
+    }
+    .subtitle {
+      font-size: 14.5px;
+      color: #CBD5E1;
+      max-width: 620px;
+      line-height: 1.5;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+    .card {
+      background: rgba(15, 23, 42, 0.68);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: 24px;
+      padding: 20px;
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.42);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .badge {
+      padding: 5px 11px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .badge-neb {
+      background: rgba(245, 158, 11, 0.18);
+      border: 1px solid rgba(245, 158, 11, 0.5);
+      color: #FDE68A;
+    }
+    .badge-maccon {
+      background: rgba(249, 115, 22, 0.18);
+      border: 1px solid rgba(249, 115, 22, 0.52);
+      color: #FED7AA;
+    }
+    .dur {
+      font-size: 12px;
+      font-weight: 700;
+      color: #94A3B8;
+    }
+    .card h2 {
+      font-size: 22px;
+      font-weight: 900;
+    }
+    .card p {
+      font-size: 13.5px;
+      line-height: 1.48;
+      color: #CBD5E1;
+    }
+    .video-box {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      max-height: 560px;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #020617;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-top: 2px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 800;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary-neb {
+      background: linear-gradient(135deg, #F59E0B, #38BDF8);
+      color: #06101F;
+    }
+    .btn-primary-maccon {
+      background: linear-gradient(135deg, #F97316, #2DD4BF);
+      color: #06101F;
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #F8FAFC;
+      font-size: 13px;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 34px;
+      font-size: 12.5px;
+      color: #94A3B8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand-pill">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="32,3 58,17.5 58,46.5 32,61 6,46.5 6,17.5" fill="#F59E0B" fill-opacity="0.18" stroke="#38BDF8" stroke-width="2.6"/>
+          <polygon points="32,14 48,22 32,30 16,22" fill="#FFFFFF"/>
+          <polygon points="16,24 31,32 31,45 16,37" fill="#F59E0B"/>
+          <polygon points="48,24 33,32 33,45 48,37" fill="#38BDF8"/>
+        </svg>
+        <div>
+          <div class="brand-name">MJP</div>
+          <div class="brand-sub">Distributor Bata Ringan</div>
+        </div>
+      </div>
+      <h1>Video Presentasi Produk (Vertikal 9:16)</h1>
+      <p class="subtitle">
+        Putar langsung di HP atau unduh file MP4 Full HD (1080×1920) siap kirim ke Toko Bangunan, Perusahaan/Kontraktor Besar, dan proyek Sekolah Rakyat.
+      </p>
+    </header>
+
+    <main class="grid">
+      <!-- VIDEO 1: NEW ERA BLOCK -->
+      <article class="card">
+        <div class="card-head">
+          <span class="badge badge-neb">Video 1 · AAC Presisi</span>
+          <span class="dur">1080×1920 · 2m 17d</span>
+        </div>
+        <h2>Bata Ringan New Era Block (NEB)</h2>
+        <p>
+          Presentasi lengkap teknologi AAC, dimensi 60×20 cm (tebal 7,5 &amp; 10 cm), 6 keunggulan utama, serta solusi khusus Sekolah Rakyat, proyek besar &amp; toko bangunan.
+        </p>
+        <div class="video-box">
+          <video controls playsinline preload="metadata" poster="./poster_neb.jpg">
+            <source src="./MJP_New_Era_Block_Vertikal_WA.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary-neb" href="https://github.com/grandhgn01/mjp-video-presentasi/releases/download/v1.0/MJP_New_Era_Block_Vertikal_WA.mp4" download>
+            ⬇ Unduh MP4 Siap WhatsApp (6,9 MB · Full HD)
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/grandhgn01/mjp-video-presentasi/releases/download/v1.0/MJP_New_Era_Block_Vertikal.mp4" download>
+            ⬇ Unduh Versi Master Bitrate Tinggi (24,5 MB · Full HD)
+          </a>
+        </div>
+      </article>
+
+      <!-- VIDEO 2: MACCON LITE -->
+      <article class="card">
+        <div class="card-head">
+          <span class="badge badge-maccon">Video 2 · Kuat &amp; Ekonomis</span>
+          <span class="dur">1080×1920 · 2m 13d</span>
+        </div>
+        <h2>Bata Ringan Maccon Lite</h2>
+        <p>
+          Presentasi lengkap inovasi pabrik AAC terbesar Indonesia Timur: kuat namun ekonomis, tahan api &amp; rayap, kedap suara, dan ideal untuk Sekolah Rakyat, proyek besar &amp; toko.
+        </p>
+        <div class="video-box">
+          <video controls playsinline preload="metadata" poster="./poster_maccon.jpg">
+            <source src="./MJP_Maccon_Lite_Vertikal_WA.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary-maccon" href="https://github.com/grandhgn01/mjp-video-presentasi/releases/download/v1.0/MJP_Maccon_Lite_Vertikal_WA.mp4" download>
+            ⬇ Unduh MP4 Siap WhatsApp (7,0 MB · Full HD)
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/grandhgn01/mjp-video-presentasi/releases/download/v1.0/MJP_Maccon_Lite_Vertikal.mp4" download>
+            ⬇ Unduh Versi Master Bitrate Tinggi (25,0 MB · Full HD)
+          </a>
+        </div>
+      </article>
+    </main>
+
+    <footer class="footer">
+      MJP — Distributor Bata Ringan · Draft Presentasi Produk v1.0 (Siap Revisi)
+    </footer>
+  </div>
+</body>
+</html>
